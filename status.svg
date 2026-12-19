@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="56" viewBox="0 0 640 56" role="img" aria-label="Status"><title>Status</title><style>
+:root{--text:#0f0f0f;--muted:#606060;--line:#e0e0e0;--bar:#cccccc;
+--accent:#ff0000}
+@media (prefers-color-scheme:dark){:root{--text:#f1f1f1;--muted:#aaaaaa;
+--line:#303030;--bar:#3f3f3f;--accent:#ff0000}}
+text{font-family:Roboto,"Segoe UI",Arial,Helvetica,sans-serif}
+</style><path d="M164 12H476Q480 12 480 16V40Q480 44 476 44H164Q160 44 160 40V16Q160 12 164 12Z" fill="none" style="stroke:var(--line)"/><path d="M164 12H476Q480 12 480 16V40Q480 44 476 44H164Q160 44 160 40V16Q160 12 164 12Z" fill="none" style="stroke:var(--accent)" stroke-width="2" stroke-linecap="round" stroke-dasharray="12 88" pathLength="100"><animate attributeName="stroke-dashoffset" values="0;-100" dur="4s" repeatCount="indefinite"/></path><g opacity="1"><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.42;0.46;0.92;0.96;1" calcMode="spline" keySplines="0 0 1 1;.4 0 .2 1;0 0 1 1;.4 0 .2 1;0 0 1 1" dur="8.0s" repeatCount="indefinite"/><text x="320.0" y="33" text-anchor="middle" font-size="13" font-weight="500" style="fill:var(--text)">Hey, I&#x27;m cikeZ00</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.42;0.46;0.92;0.96;1" calcMode="spline" keySplines="0 0 1 1;.4 0 .2 1;0 0 1 1;.4 0 .2 1;0 0 1 1" dur="8.0s" repeatCount="indefinite"/><text x="320.0" y="33" text-anchor="middle" font-size="13" font-weight="500" style="fill:var(--text)">Nya~ &lt;3</text></g></svg>
