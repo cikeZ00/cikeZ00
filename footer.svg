@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="cikeZ00 footer"><title>cikeZ00 footer</title><style>
+:root{--text:#0f0f0f;--muted:#606060;--line:#e0e0e0;--bar:#cccccc;
+--accent:#ff0000}
+@media (prefers-color-scheme:dark){:root{--text:#f1f1f1;--muted:#aaaaaa;
+--line:#303030;--bar:#3f3f3f;--accent:#ff0000}}
+text{font-family:Roboto,"Segoe UI",Arial,Helvetica,sans-serif}
+</style><path d="M5 1H1195Q1199 1 1199 5V59Q1199 63 1195 63H5Q1 63 1 59V5Q1 1 5 1Z" fill="none" style="stroke:var(--line)"/><path d="M5 1H1195Q1199 1 1199 5V59Q1199 63 1195 63H5Q1 63 1 59V5Q1 1 5 1Z" fill="none" style="stroke:var(--accent)" stroke-width="2" stroke-linecap="round" stroke-dasharray="12 88" pathLength="100"><animate attributeName="stroke-dashoffset" values="0;-100" dur="7s" repeatCount="indefinite"/></path><text x="24" y="38" font-size="14" font-weight="600" style="fill:var(--text)">cikeZ00</text></svg>
